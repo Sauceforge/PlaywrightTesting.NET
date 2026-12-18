@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Playwright" Version="1.66.0" />
-    <PackageReference Include="TUnit.Playwright" Version="1.95.2" />
+    <PackageReference Include="TUnit.Playwright" Version="1.95.3" />
   </ItemGroup>
 
 </Project>
